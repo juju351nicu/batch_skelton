@@ -1,0 +1,19 @@
+spring:
+  # DBに関する設定
+  datasource:
+  # JDBC URL
+    url: jdbc:mysql://localhost:3306/todo?serverTimezone=Asia/Tokyo&useUnicode=yes&characterEncoding=UTF-8
+    # JDBC ドライバーの完全修飾名
+    driverClassName: com.mysql.cj.jdbc.Driver
+    # DBのログインユーザー名
+    username: root
+  # session設定
+#  session:
+#    jdbc:
+#      initialize-schema: always
+#      flush-mode: IMMEDIATE
+  sql:
+    init:
+      mode: always
+
+
